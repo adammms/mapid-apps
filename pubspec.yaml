@@ -1,0 +1,32 @@
+name: mapid_apps
+description: MAPID Apps — modul Home (dibangun dari desain Figma "MAPID-APPS").
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # State management: Provider (ChangeNotifier). Paling sederhana untuk dipelajari
+  # dan direkomendasikan di dokumentasi resmi Flutter.
+  provider: ^6.1.2
+  # Menampilkan mockup HP saat dijalankan di Chrome (hanya mode debug).
+  device_preview: ^1.2.0
+  flutter_svg: ^2.5.1
+  google_fonts: ^9.0.0
+  image_picker: ^1.2.4
+  qr_flutter: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/google_fonts/
